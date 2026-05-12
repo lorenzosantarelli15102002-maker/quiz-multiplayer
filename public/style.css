@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #111;
+  color: white;
+}
+
+.container,
+.mobileContainer {
+  padding: 20px;
+}
+
+button {
+  border: none;
+  border-radius: 12px;
+  padding: 20px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.answersGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.red {
+  background: #e53935;
+}
+
+.blue {
+  background: #1e88e5;
+}
+
+.yellow {
+  background: #fdd835;
+  color: black;
+}
+
+.green {
+  background: #43a047;
+}
+
+#timer {
+  font-size: 80px;
+  text-align: center;
+  margin: 20px 0;
+}
+
+#leaderboard {
+  margin-top: 30px;
+}
+
+.playerCard {
+  background: #222;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}

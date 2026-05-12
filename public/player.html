@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Giocatore</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="mobileContainer">
+
+  <h1>Entra nel Quiz</h1>
+
+  <input type="text" id="pin" placeholder="PIN stanza">
+
+  <input type="text" id="nickname" placeholder="Nickname">
+
+  <button id="joinBtn">ENTRA</button>
+
+  <div id="questionArea"></div>
+
+  <div class="answersGrid">
+
+    <button class="answer red" data-answer="A"></button>
+    <button class="answer blue" data-answer="B"></button>
+    <button class="answer yellow" data-answer="C"></button>
+    <button class="answer green" data-answer="D"></button>
+
+  </div>
+
+  <div id="feedback"></div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="player.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "Generale": [
+{
+      "question": "Capitale d'Italia?",
+      "options": [
+        "Roma",
+        "Milano",
+        "Torino",
+        "Napoli"
+      ],
+      "answer": "Roma",
+      "points": 100
+    },
+    {
+      "question": "2 + 2?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": "4",
+      "points": 100
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Kahoot Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>KAHOOT CLONE</h1>
+
+  <button id="createRoomBtn">
+    CREA STANZA
+  </button>
+
+  <h2 id="roomPin"></h2>
+
+  <div id="players"></div>
+
+  <button id="startBtn">
+    START
+  </button>
+
+  <div id="questions"></div>
+
+  <div id="currentQuestion"></div>
+
+  <div id="timer"></div>
+
+  <div id="leaderboard"></div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
